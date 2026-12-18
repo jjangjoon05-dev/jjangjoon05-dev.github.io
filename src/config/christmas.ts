@@ -8,8 +8,8 @@ export const christmas = {
   memories: [
     {
       art: 'bauble', label: '빨간 유리 구슬',
-      title: '우리가 처음 만난 날',
-      message: '처음 널 만났던 날에 먹은 떡볶이.\n그때는 우리가 이렇게 가까워질 줄 몰랐는데.\n이렇게 2번째 크리스마스를 같이 보낼 줄이야.',
+      title: '우리가 처음 사진 찍은 날',
+      message: '처음 찍은 사진이다 보니 엄청 어색해보이네.\n그때는 우리가 이렇게 가까워질 줄 몰랐는데.\n이렇게 2번째 크리스마스를 같이 보낼 줄이야.',
       photo: './images/memories/01.jpg', focalPoint: '50% 50%', fit: 'contain'
     },
     {
@@ -39,7 +39,7 @@ export const christmas = {
     {
       art: 'heart', label: '유리 하트',
       title: '우리의 일상생활',
-      message: '어느 한 순간보다\n주애가 있는 사소한 일상이 제일 좋아.\n앞으로도 잘 부탁해, 같이 좋은 날들 만들자!',
+      message: '어느 한 순간보다\n주애랑 보내는 사소한 일상이 제일 좋아.\n앞으로도 같이 좋은 날들 많이 만들자!',
       photo: './images/memories/06.jpg', focalPoint: '50% 50%', fit: 'contain'
     },
   ] as {art:string; label:string; title:string; message:string; photo:string; focalPoint:string; fit:'contain'|'cover'}[],
@@ -76,9 +76,9 @@ export const christmas = {
 {보내는이}이가`,
   closingLines: [
     '우리가 함께 웃었던 날들 사이에\n오늘도 오래 남았으면 좋겠어.',
-    '앞으로 맞이할 크리스마스도\n주애와 함께하고 싶어.'
+    '앞으로 주애와 함께 \n크리스마스를 보내고 싶어.'
   ],
-  surprise: ['그런데', '이제 내 쪽을 봐줘.'],
+  surprise: ['마지막으로...', '사랑해 주애야.'],
   showSurprise: true,
   music: { cabin: './audio/carol.mp3', finale: './audio/starlight.mp3', volume: .40, effects: .32 },
   animation: { respectReducedMotion: true, gentle: false }

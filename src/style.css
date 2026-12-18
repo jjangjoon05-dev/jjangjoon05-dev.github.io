@@ -97,3 +97,15 @@ button:disabled{cursor:default}
 @media(max-height:550px) and (min-aspect-ratio:1/1){.title>span{font-size:25px}.title strong{font-size:43px}.intro-copy{top:46%}.flourish{margin:8px 0}.opening-lines{font-size:13px}.chapter{top:var(--top)}.paper-stage{gap:7px}.polaroid{width:min(55vh,265px);padding:8px}.photo-title{font-size:14px;margin:5px 0}.handwriting{font-size:17px;margin-bottom:0}.end-actions{gap:8px}.surprise{margin:8px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.03s!important}}
 
+
+.album-photo{touch-action:pan-y;user-select:none}
+.album-photo .print img{min-width:0;min-height:0;animation:appear .28s both}
+.album-photo .print{grid-template:100% / 100%}
+.album-actions{display:flex;align-items:center;justify-content:center;gap:12px;color:#fff0cf;text-shadow:0 1px 5px #160e09}
+.album-actions button{min-height:44px;padding:6px 10px;font-size:15px}
+.album-actions button:disabled{opacity:.4}
+.album-actions output{font-size:14px;white-space:nowrap}
+.album-actions .save-memory{border-left:1px solid #e6c98a66;padding-left:18px}
+.paper-stage:has(.album-actions){overflow-y:auto;justify-content:safe center;padding:calc(var(--top) + 40px) 0 var(--bottom);gap:12px}
+.album-photo{flex-shrink:0}
+@media(max-height:550px){.album-photo{width:min(48vh,245px)}}

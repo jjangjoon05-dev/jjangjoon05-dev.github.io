@@ -1,8 +1,12 @@
 import {useLayoutEffect, useRef} from 'react'
 import {gsap} from 'gsap'
 import {christmas} from './config/christmas'
-import {asset} from './assets'
+import {album,asset} from './assets'
 import './finale.css'
+
+const framesByMemory = christmas.memories.flatMap(memory =>
+  album(memory.photo).map(photo => ({...memory, photo}))
+)
 
 type Props = {
   part: 'memories' | 'dedication'
@@ -24,7 +28,7 @@ export function Finale({part, reduced, onFinish}: Props) {
   useLayoutEffect(() => {
     const root = stage.current!
     const frames = Array.from(root.querySelectorAll<HTMLElement>('.film-frame'))
-    const interval = photos ? 3 : 3.4
+    const interval = photos ? Math.max(2, Math.min(3, 36 / frames.length)) : 3.4
     const fade = reduced ? .16 : .85
     const film = gsap.timeline({onComplete: () => finish.current()})
     film.fromTo(root, {opacity:0}, {opacity:1, duration:fade}, 0)
@@ -51,8 +55,8 @@ export function Finale({part, reduced, onFinish}: Props) {
   },[photos,reduced])
 
   return <div ref={stage} className={'film '+part}>
-    {photos ? christmas.memories.map(memory =>
-      <figure className="film-frame" key={memory.art}>
+    {photos ? framesByMemory.map((memory,index) =>
+      <figure className="film-frame" key={index}>
         <img className="film-print" src={asset(memory.photo)}
           style={{objectPosition:memory.focalPoint}} alt={memory.title}
           onError={e=>{e.currentTarget.src=asset('./art/cabin.webp')}}/>

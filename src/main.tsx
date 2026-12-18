@@ -1,3 +1,4 @@
+import {MemoryAlbum} from './MemoryAlbum'
 import {useEffect,useLayoutEffect,useRef,useState} from 'react'
 import {createRoot} from 'react-dom/client'
 import {gsap} from 'gsap'
@@ -20,7 +21,7 @@ function App(){
   const [toast,setToast]=useState(''),[reset,setReset]=useState(false)
   const [size,setSize]=useState({w:innerWidth,h:innerHeight})
   const root=useRef<HTMLElement>(null),canvas=useRef<HTMLCanvasElement>(null)
-  const jobs=useRef(new Set<gsap.core.Animation>()), panel=useRef<HTMLButtonElement>(null)
+  const jobs=useRef(new Set<gsap.core.Animation>())
   const lastPhoto=useRef<Point>({x:.5,y:.5}), activeId=useRef<number|null>(null)
   const memoryReturn=useRef<Step>(s.backTo??'decorate')
   const initialScene=s.step==='memory'?s.backTo??'decorate':s.step
@@ -71,7 +72,6 @@ function App(){
     return ()=>{cancelAnimationFrame(frame);document.removeEventListener('visibilitychange',restart)}
   },[ready,size])
   useEffect(()=>{
-    if(s.step==='memory'&&!pending)panel.current?.focus({preventScroll:true})
     if(s.step==='letter'){setInstant(motion.reduced);root.current?.querySelector<HTMLElement>('.letter-scroll')?.focus()}
   },[s.step,pending])
   function audio(){const v=current.current;sound.setFinal(late(v.step==='memory'?v.backTo??'decorate':v.step));sound.start()}
@@ -235,10 +235,8 @@ function App(){
       {s.step==='star'&&target(6,{x:w/2,y:L.tray.y+L.tray.h*.4},Math.max(54,L.itemSize),'황금별 달기')}
       {s.step==='gift'&&<button className="hit" style={{left:L.gift.x,top:L.gift.y,width:L.giftSize*1.2,height:L.giftSize*1.1}} aria-label="트리 아래 선물 열기" onClick={openGift} disabled={busy}/>}
       {visiblePhoto&&<div className={'paper-stage '+(closing?'depart':'')} style={{'--ox':(lastPhoto.current.x-.5)*w+'px','--oy':(lastPhoto.current.y-.5)*h+'px'} as React.CSSProperties}>
-        <button className="polaroid" ref={panel} onClick={keep} aria-label="사진을 눌러 추억을 간직해 줘.">
-          <span className="print"><img src={asset(mem.photo)} style={{objectFit:mem.fit,objectPosition:mem.focalPoint}} alt={mem.title} onError={e=>{const img=e.currentTarget;img.onerror=null;img.src=asset('./art/cabin.webp')}}/></span>
-          <span className="photo-title">{mem.title}</span><span className="handwriting">{mem.message}</span></button>
-        <span className="paper-hint">사진을 눌러 추억을 간직해 줘.</span></div>}
+        <MemoryAlbum memory={mem} onKeep={keep} closing={closing}/>
+      </div>}
       {s.step==='envelope'&&<div className={'envelope-stage '+(closing?'unseal':'')}><p>너에게 보내는 편지</p><button aria-label="봉투를 열어 편지 읽기" onClick={openEnvelope}><img className="open-flap" src={asset('./art/open-envelope.webp')} alt=""/><span className="insert"/><img className="closed-envelope" src={asset('./art/envelope.webp')} alt="붉은 밀랍으로 봉한 편지"/><img className="seal" src={asset('./art/seal.webp')} alt=""/><span className="address">{cfg.girlfriend}에게</span></button></div>}
       {s.step==='letter'&&<div className="letter-stage"><article className="letter-scroll" tabIndex={0} aria-label="크리스마스 편지" onClick={()=>setInstant(true)}>
         <div className="stationery"><div className="letter-head" aria-hidden><i/>✧<i/></div>
