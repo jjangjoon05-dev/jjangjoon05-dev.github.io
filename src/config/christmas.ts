@@ -78,7 +78,7 @@ export const christmas = {
     '우리가 함께 웃었던 날들 사이에\n오늘도 오래 남았으면 좋겠어.',
     '앞으로 맞이할 크리스마스도\n주애와 함께하고 싶어.'
   ],
-  surprise: ['그런데 아직 선물이 하', '이제 내 쪽을 봐줘.'],
+  surprise: ['그런데 ', '이제 내 쪽을 봐줘.'],
   showSurprise: true,
   music: { cabin: './audio/carol.mp3', finale: './audio/starlight.mp3', volume: .40, effects: .32 },
   animation: { respectReducedMotion: true, gentle: false }
