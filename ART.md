@@ -1,0 +1,33 @@
+# 원화와 배치
+
+내장 이미지 생성 도구로 이 프로젝트의 원화를 만들고 WebP로 압축했습니다. 배경은 화면 비율에 따라 두 장 중 한 장을 사용합니다. 투명한 전나무, 장식, 장식함, 선물, 불꽃, 앞쪽 가지는 각각 독립적으로 그립니다. 종이 결은 직접 생성한 작은 반복 텍스처입니다.
+
+## cabin
+
+Use case: illustration-story. A sumptuous full bleed 3:2 landscape painted backdrop for a cinematic European Christmas picture book game. Eye level looking straight at the back wall of a cozy antique mountain chalet at blue hour. Left third: substantial red-brick fireplace with small luminous amber fire, stone hearth and carved walnut mantle, evergreen sprigs, two burgundy stockings and candles. Center: uncluttered darker warm walnut wall with simple wainscot, open floor and a richly faded oval red-vintage rug for a large fir tree that will be composited later. Right third: large frosted mullioned window overlooking a rich midnight turquoise snowy evergreen forest and stars. Far right a little wooden chair with plaid throw. Beamed ceiling. Delicate swags of evergreen branches at very top corners. French vintage holiday book illustration, visible fine dry-brush gouache over canvas, nuanced detailed wood grain, pine greenery, Venetian chiaroscuro, candlelit ochre and chestnut, cool winter blue. Beautiful intimate cinematic lighting. Rich saturated depth and clear silhouettes. NO standing Christmas tree anywhere inside, no gift, no box, no frames around the art, no text. Whole illustration edge to edge.
+
+## fir
+
+Use case: illustration-story. Isolated cutout on transparent background, single full lush old noble fir Christmas tree in a short antique bronze tree stand, seen front on from eye level. Portrait proportions, tree fills entire image height, whole tip and stand visible, widest lower branches 73 percent of height. Complex organic layered and slightly asymmetric tiers of needle-dense feathery natural spreading fir branches, some umber twigs visible, irregular tapered tip, elegantly drooping branches. Intricate hand-painted European vintage winter book gouache, realistic fine engraved detail. Very dark forest-green in shadows, softly highlighted pine needles on left with gold hearth sidelight, a few cool silver teal edges from right moonlight. Clear focal contrast with golden bronze pot. No stars, absolutely NO decorations/lights/snow/garlands, no background or ground, no text or border.
+
+## objects
+
+Use case: illustration-story. A game artist's meticulously hand-painted Christmas inventory atlas on TRANSPARENT background. Strict regular grid: FOUR columns and THREE rows of EQUAL square cells. Landscape 4:3 canvas. Each object isolated, centered in its own cell with generous transparent margins, no labels, no shadows beyond object, no overlapping. First row left to right: single round cranberry-red glass bauble with antique gold cap and thin tiny loop; single antique gold brass Christmas bell with hanging loop; single delicate six-sided faceted ice crystal snowflake; single plush burgundy velvet ribbon bow with hanging tails. Second row left to right: tiny caramel mohair teddy bear; single translucent pink blown glass heart ornament; single dimensional luminous gilded five-pointed star tree topper; small closed walnut ornament chest with curved hinged lid and brass latch (wide front angle). Third row left to right: open walnut chest with raised wooden lid showing burgundy felt empty interior; square deep burgundy Christmas gift box base ONLY open top no lid, narrow gold vertical ribbon; separate matching burgundy gift box LID ONLY shallow top with large gold satin bow; closed creamy envelope front showing red wax seal. Each object lit warmly from upper left, textured gouache painted antique holiday catalogue style, crisp beautiful silhouette. EXACTLY twelve objects four columns three rows, no extras, white checker pattern forbidden.
+
+## memories
+
+Use case: illustration-story. One continuous production contact sheet in perfectly equal 3 columns x 2 rows (SIX independent images), no borders or gutters. Six different wistful cinematic winter snapshots without people or writing; painterly 35mm film texture with warm muted vintage rich colors, intimate and beautiful. Top left: snow falling on a narrow lamplit street at blue hour. Top middle: two steaming mugs in a cozy cafe, candle on dark oak table. Top right: a snowy pine valley and mountains from a train window. Bottom left: winter flower shop with wrapped red flowers in soft golden evening light. Bottom middle: two knitted mittens resting on an open notebook beside tea. Bottom right: a snowy path leading to a cabin with a golden window under a starry midnight sky. Entire 3:2 landscape canvas, each cell square edge to edge no collage overlaps, no captions, no frames, no text.
+
+## 추가 원화
+
+- 세로 오두막 원화는 2:3 세로 구도로 배치합니다. 왼쪽 끝에 벽난로, 오른쪽 끝에 창문을 두고 가운데는 전나무 자리로 비워 둡니다. 파일은 `public/art/cabin-mobile.webp`입니다.
+- 긴 장식함 원화는 투명 배경에 그린 호두나무 상자입니다. 안감은 자줏빛 벨벳이며 화면 아래쪽에 `public/art/tray.webp`를 배치합니다.
+- 추가 소품 시트는 4열 2행으로 만들었습니다. 첫 줄은 뚜껑, 묶인 금빛 리본, 풀린 리본, 꼬리표입니다. 둘째 줄은 열린 봉투, 밀랍 인장, 전경의 솔가지, 불꽃입니다. 잘라낸 그림은 모두 `public/art/`에 있습니다.
+- 추억 그림 여섯 장의 기본 인화본은 `public/images/memories/01.jpg`부터 `06.jpg`입니다.
+
+
+## 크리스마스 점등 장식
+
+내장 이미지 생성 도구로 제작한 장식 시트를 여섯 개의 투명 그림으로 정리해 `public/art/trim.webp`에 배치했습니다. `src/illumination.ts`에서 조명 순서와 장식 위치를 조정합니다.
+
+Use case: illustration-story. A premium antique Christmas picture book game asset spritesheet with REAL TRANSPARENT background, square format. Precisely two rows of THREE equal columns of single individual items, each item isolated at the center of its equal grid cell with generous empty margins. NO grid lines, text or labels, no surfaces, no shadows beyond silhouette. Top row left to right: one short crimson velvet luxurious French multi-loop Christmas ribbon bow with two short curled ends edged in fine antique gold, one spherical highly reflective champagne gold ribbed vintage Christmas glass ornament with tiny cap, one round ruby red Christmas bauble with slender painted gold filigree snowflake and a gold cap. Bottom row: one realistic deep red poinsettia flower head with yellow stamens facing directly towards viewer, one short cluster of shiny holly berries and forest green leaves with a single small pinecone, one cream pearl spherical glass ornament with elaborate golden snowflake filigree on it and golden cap. No strings. Each item fills about 75% of cell width. Exactly 6 items, three across, two down. Classic Victorian illustrated storybook, hand-painted realistic gouache with finely detailed luminous candlelit gold highlights from upper left, warm saturated colors, rich dimensional shadows, sophisticated, timeless and exquisite materials. Clear silhouettes on transparent background.

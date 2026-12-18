@@ -1,0 +1,20 @@
+# Dependencies and generated files
+node_modules/
+dist/
+.vite/
+*.log
+
+# Local Windows tools and offline copy
+/.tools/
+/npm.cmd
+/수정 반영.cmd
+/크리스마스트리 열기.html
+/배포된 트리 열기.url
+
+# Hosting metadata, local settings and secrets
+/.openai/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
